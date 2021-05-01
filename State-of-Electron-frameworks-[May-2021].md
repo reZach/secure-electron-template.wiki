@@ -1,1 +1,19 @@
-body
+There are a _lot_ of templates, guides and boilerplates on how to make Electron apps, but many are out of date due to the rapid frequency of updates to the core [Electron](https://github.com/electron/electron) library (which is a _very good thing!_). I wanted to create an objective comparison to these templates in order to guide users for picking the template that makes sense for them.
+
+For each boilerplate/template, public metrics such as the number of stars, commits, open/closed issues, repository create date and Electron version will be listed to you a good overview of the health and status of the template. The top contenders will be given further review later in this post.
+
+# Electron templates/boilerplates - May 2021
+|Name|Author|Electron version|URL|License|Stars|Commits|Issues (open/closed)|Create date|About|
+|---|---|---|---|---|---|---|---|---|---|
+|**secure-electron-template**|[reZach](https://github.com/reZach)|12.0.5|[Github](https://github.com/reZach/secure-electron-template)|MIT|687|184|7/49|2020-01-02|The best way to build Electron apps with security in mind|
+|electron-boilerplate|[sindresorhus](https://github.com/sindresorhus)|7.1.1|[Github](https://github.com/sindresorhus/electron-boilerplate)|MIT|1.5k|58|5/12|2015-04-23|Boilerplate to kickstart creating an app with Electron|
+|electron-boilerplate|[szwacz](https://github.com/szwacz)|12.0.2|[Github](https://github.com/szwacz/electron-boilerplate)|MIT|3k|441|0/210|2015-04-25|Boilerplate application for Electron runtime|
+|electron-react-boilerplate|[electron-react-boilerplate](https://github.com/electron-react-boilerplate)|11.0.1|[Github](https://github.com/electron-react-boilerplate/electron-react-boilerplate)|MIT|17.5k|986|104/1300|2015-05-18|A Foundation for Scalable Cross-Platform Apps|
+|lein_template_descjop|[karad](https://github.com/karad)|1.6.6|[Github](https://github.com/karad/lein_template_descjop)|MIT|393|98|6/7|2015-04-17|A Leiningen template(Clojure/ClojureScript Project) for Web based desktop application with Electron (atom-shell)|
+|electron-quick-start|[electron](https://github.com/electron)|12.0.5|[Github](https://github.com/electron/electron-quick-start)|CC0-1.0|8.5k|290|11/210|2015-10-16|Clone to try a simple Electron app|
+|bozon|[railsware](https://github.com/railsware)|12.0.2|[Github](https://github.com/railsware/bozon)|MIT|693|523|6/53|2016-04-26|Command line tool for building, testing and publishing modern Electron applications|
+|electron-vue|[SimulatedGREG](https://github.com/SimulatedGREG)|2.0.4|[Github](https://github.com/SimulatedGREG/electron-vue)|MIT|13.9k|844|237/656|2016-05-12|An Electron & Vue.js quick start boilerplate with vue-cli scaffolding, common Vue plugins, electron-packager/electron-builder, unit/e2e testing, vue-devtools, and webpack|
+|electron-next-skeleton|[leo](https://github.com/leo)|1.7.10|[Github](https://github.com/leo/electron-next-skeleton)|MIT|169|129|3/3|2017-07-16|An example Electron app built with Next.js|
+|electron-sandbox-boilerplate|[kewde](https://github.com/kewde)|1.7.15|[Github](https://github.com/kewde/electron-sandbox-boilerplate)|MIT|71|83|9/4|2017-09-13|A simple example for a (more reasonably) secure electron application, by enabling the sandbox and forcing communication over IPC|
+|angular-electron|[maximegris](https://github.com/maximegris)|12.0.2|[Github](https://github.com/maximegris/angular-electron)|MIT|4.6k|449|12/477|2017-04-02|Ultra-fast bootstrapping with Angular and Electron (Typescript + SASS + Hot Reload)|
+|photon|[connors](https://github.com/connors)|Unknown|[Github](https://github.com/connors/photon)|MIT|9.6k|261|66/37|2015-09-28|The fastest way to build beautiful Electron apps using simple HTML and CSS|
