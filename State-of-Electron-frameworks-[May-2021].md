@@ -110,7 +110,7 @@ These templates should only be used on your local machine and should _not_ rende
 - Recommend security enhancements
 
 **[electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate)**
-- Typescript
+- React w/ Typescript
 - Can distribute right away
 - Recommend security enhancements
 
