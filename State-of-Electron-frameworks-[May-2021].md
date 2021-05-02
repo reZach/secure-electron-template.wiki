@@ -43,3 +43,30 @@ For each of these templates, we will compare _features_ each template provides, 
 |[secure-electron-template](https://github.com/reZach/secure-electron-template)|✅|❌|Webpack|✅ (library)|React|Redux|✅ (library)|✅ (library)|✅ (library)|✅ (library)|
 |[electron-boilerplate](https://github.com/szwacz/electron-boilerplate)|✅|✅ (library)|Webpack|✅ (library)|JS|❌|✅ (example)|❌|❌|❌|
 |[electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate)|✅|✅ (library)|Webpack|✅ (library)|React (w/ Typescript)|❌|❌|❌|❌|❌|
+|[electron-quick-start](https://github.com/electron/electron-quick-start)|✅|❌|❌|❌|JS|❌|❌|❌|❌|❌|
+|[bozon](https://github.com/railsware/bozon)|✅|✅ (library)|Webpack|✅ (library)|JS|❌|❌|❌|❌|❌|❌|
+|[angular-electron](https://github.com/maximegris/angular-electron)|✅|✅ (library)|Webpack|✅ (library)|Angular|✅ (library)|❌|❌|✅ (library)|❌|
+
+After this review, the up-to-date templates are placed into three camps: kitchen-sinks, hello worlds and bare minimum.
+
+## Kitchen sinks
+These templates have more features than other templates. These templates may include features you may or may not desire for your application.
+- [secure-electron-template](https://github.com/reZach/secure-electron-template)
+- [angular-electron](https://github.com/maximegris/angular-electron)
+
+## Hello worlds
+These templates have just enough to get you started, but may not have all the components set up for a production-ready app.
+- [electron-boilerplate](https://github.com/szwacz/electron-boilerplate) (szwacz)
+- [electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate)
+- [bozon](https://github.com/railsware/bozon)
+
+## Bare minimum
+This template is likely best if you want to write the entire app with nothing extra from the template.
+- [electron-quick-start](https://github.com/electron/electron-quick-start)
+
+# Security review
+It has been [the trend](https://www.electronjs.org/docs/tutorial/security#2-do-not-enable-nodejs-integration-for-remote-content) to move towards more secure way of building Electron applications. We will do a security review based on [the checklist](https://www.electronjs.org/docs/tutorial/security#checklist-security-recommendations) from the Electron team on the most up-to-date templates.
+
+|Name|Load secure content|
+|---|---|
+|[secure-electron-template](https://github.com/reZach/secure-electron-template)|✅|
