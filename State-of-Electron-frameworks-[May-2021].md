@@ -5,7 +5,7 @@ For each boilerplate/template, public metrics such as the number of stars, commi
 # Electron templates/boilerplates - May 2021
 |Name|Author|Supported|Electron version|URL|License|Stars|Commits|Issues (open/closed)|Create date|About|
 |---|---|---|---|---|---|---|---|---|---|---|
-|**secure-electron-template**|[reZach](https://github.com/reZach)|✅|12.0.5|[Github](https://github.com/reZach/secure-electron-template)|MIT|687|184|7/49|2020-01-02|The best way to build Electron apps with security in mind|
+|secure-electron-template|[reZach](https://github.com/reZach)|✅|12.0.5|[Github](https://github.com/reZach/secure-electron-template)|MIT|687|184|7/49|2020-01-02|The best way to build Electron apps with security in mind|
 |electron-boilerplate|[sindresorhus](https://github.com/sindresorhus)|❌|7.1.1|[Github](https://github.com/sindresorhus/electron-boilerplate)|MIT|655|94|2/13|2015-04-23|Boilerplate to kickstart creating an app with Electron|
 |generator-electron|[sindresorhus](https://github.com/sindresorhus)|❌|7.1.1|[Github](https://github.com/sindresorhus/generator-electron)|MIT|1.5k|58|5/12|2015-04-23|Scaffold out an Electron app boilerplate|
 |electron-boilerplate|[szwacz](https://github.com/szwacz)|✅|12.0.2|[Github](https://github.com/szwacz/electron-boilerplate)|MIT|3k|441|0/210|2015-04-25|Boilerplate application for Electron runtime|
@@ -40,7 +40,7 @@ For each of these templates, we will compare _features_ each template provides, 
 
 |Name|Hello world|E2E tests|Bundler|Create distributable|JS framework|Page routing|Local data store|Custom context menu|i18n support|License key validation|
 |---|---|---|---|---|---|---|---|---|---|---|
-|[secure-electron-template](https://github.com/reZach/secure-electron-template)|✅|❌|Webpack|✅ (library)|React|Redux|✅ (library)|✅ (library)|✅ (library)|✅ (library)|
+|[secure-electron-template](https://github.com/reZach/secure-electron-template)|✅|❌|Webpack|✅ (library)|React|✅ (library)|✅ (library)|✅ (library)|✅ (library)|✅ (library)|
 |[electron-boilerplate](https://github.com/szwacz/electron-boilerplate) (szwacz)|✅|✅ (library)|Webpack|✅ (library)|JS|❌|✅ (example)|❌|❌|❌|
 |[electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate)|✅|✅ (library)|Webpack|✅ (library)|React (w/ Typescript)|❌|❌|❌|❌|❌|
 |[electron-quick-start](https://github.com/electron/electron-quick-start)|✅|❌|❌|❌|JS|❌|❌|❌|❌|❌|
@@ -61,7 +61,7 @@ These templates have just enough to get you started, but may not have all the co
 - [bozon](https://github.com/railsware/bozon)
 
 ## Bare minimum
-This template is likely best if you want to write the entire app with nothing extra from the template.
+This template is likely best if you want to create your app with the least amount of pre-written code.
 - [electron-quick-start](https://github.com/electron/electron-quick-start)
 
 # Security review
@@ -84,6 +84,13 @@ Due to the fact that a number of repositories do not disable `nodeIntegration` o
 ## Production-ready templates
 These templates are ready and recommended to use when building an app you may use on your local machine or distribute/sell to others.
 
+**[electron-quick-start](https://github.com/electron/electron-quick-start)**
+- JS
+- Bare minimum template
+- Copyright rights are waived (CC0-1.0 license)
+- Requires changes for bundling/distribution
+- Recommend security enhancements
+
 **[bozon](https://github.com/railsware/bozon)**
 - JS
 - Can distribute right away
@@ -95,16 +102,20 @@ These templates are ready and recommended to use when building an app you may us
 - Secure by default
 
 ## Local-resource only templates
-These templates should only be used on your local machine and should _not_ render or use remote resources due to security settings that are not set to the recommended secure practices set out by the Electron team.
-
-**[electron-quick-start](https://github.com/electron/electron-quick-start)**
-- JS
-- Bare minimum template
-- Source code is public domain (CC0-1.0 license)
-- Requires changes for bundling/distribution
-- Recommend security enhancements
+These templates should only be used on your local machine and should _not_ render or use remote resources due to security settings that are not set to the recommended secure practices set out by the Electron team. **If security settings are updated, these templates can be valid to use for production apps**.
 
 **[electron-boilerplate](https://github.com/szwacz/electron-boilerplate)**
 - JS
 - Can distribute right away
-- Recommend security enhancements (or refactor if moving to a production app)
+- Recommend security enhancements
+
+**[electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate)**
+- Typescript
+- Can distribute right away
+- Recommend security enhancements
+
+**[angular-electron](https://github.com/maximegris/angular-electron)**
+- Angular
+- Can distribute right away
+- Has additional features you may want
+- Recommend security enhancements
