@@ -41,7 +41,7 @@ For each of these templates, we will compare _features_ each template provides, 
 |Name|Hello world|E2E tests|Bundler|Create distributable|JS framework|Page routing|Local data store|Custom context menu|i18n support|License key validation|
 |---|---|---|---|---|---|---|---|---|---|---|
 |[secure-electron-template](https://github.com/reZach/secure-electron-template)|✅|❌|Webpack|✅ (library)|React|Redux|✅ (library)|✅ (library)|✅ (library)|✅ (library)|
-|[electron-boilerplate](https://github.com/szwacz/electron-boilerplate)|✅|✅ (library)|Webpack|✅ (library)|JS|❌|✅ (example)|❌|❌|❌|
+|[electron-boilerplate](https://github.com/szwacz/electron-boilerplate) (szwacz)|✅|✅ (library)|Webpack|✅ (library)|JS|❌|✅ (example)|❌|❌|❌|
 |[electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate)|✅|✅ (library)|Webpack|✅ (library)|React (w/ Typescript)|❌|❌|❌|❌|❌|
 |[electron-quick-start](https://github.com/electron/electron-quick-start)|✅|❌|❌|❌|JS|❌|❌|❌|❌|❌|
 |[bozon](https://github.com/railsware/bozon)|✅|✅ (library)|Webpack|✅ (library)|JS|❌|❌|❌|❌|❌|❌|
@@ -67,6 +67,44 @@ This template is likely best if you want to write the entire app with nothing ex
 # Security review
 It has been [the trend](https://www.electronjs.org/docs/tutorial/security#2-do-not-enable-nodejs-integration-for-remote-content) to move towards more secure way of building Electron applications. We will do a security review based on [the checklist](https://www.electronjs.org/docs/tutorial/security#checklist-security-recommendations) from the Electron team on the most up-to-date templates.
 
-|Name|Load secure content|
-|---|---|
-|[secure-electron-template](https://github.com/reZach/secure-electron-template)|✅|
+> Note; out of all of the below security suggestions, disabling `nodeIntegration` and enabling `contextIsolation` are expected to require the most refactoring in a given Electron application if you'd like to secure your Electron application.
+
+|Name|Load secure content|Disable `nodeIntegration`|Enable `contextIsolation`|Use `setPermissionRequestHandler`|`webSecurity` enabled|CSP defined|`allowRunningInsecureContent` is false|Experimental features disabled|`enableBlinkFeatures` disabled|Do not use `allowpopups`|Verify `<webview>` options|Disable navigation|Disable creation of new windows|Do not use `openExternal`|Current version of Electron|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|[secure-electron-template](https://github.com/reZach/secure-electron-template)|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|
+|[electron-boilerplate](https://github.com/szwacz/electron-boilerplate)|✅|❌|❌|❌|✅|❌|✅|✅|✅|✅|❌|❌|❌|❌|✅|
+|[electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate)|✅|❌|❌|❌|✅|❌|✅|✅|✅|✅|❌|❌|❌|❌|✅|
+|[electron-quick-start](https://github.com/electron/electron-quick-start)|✅|✅|✅|❌|✅|❌|✅|✅|✅|✅|❌|❌|❌|✅|✅|
+|[bozon](https://github.com/railsware/bozon)|✅|✅|✅|❌|✅|❌|✅|✅|✅|✅|❌|❌|❌|❌|✅|
+|[angular-electron](https://github.com/maximegris/angular-electron)|✅|❌|❌|❌|✅|❌|✅|✅|✅|✅|❌|❌|❌|✅|✅|
+
+# Final verdict
+Due to the fact that a number of repositories do not disable `nodeIntegration` or enable `contextIsolation`, which leave large gaps in security when loading or using _remote_ content, I cannot recommend they be used for production-ready templates without updating these settings. Updating these settings _may_ require substantial work if these features are heavily used within an Electron application.
+
+## Production-ready templates
+These templates are ready and recommended to use when building an app you may use on your local machine or distribute/sell to others.
+
+**[bozon](https://github.com/railsware/bozon)**
+- JS
+- Can distribute right away
+- Recommend security enhancements
+
+**[secure-electron-template](https://github.com/reZach/secure-electron-template)**
+- React
+- Has additional features you may want
+- Secure by default
+
+## Local-resource only templates
+These templates should only be used on your local machine and should _not_ render or use remote resources due to security settings that are not set to the recommended secure practices set out by the Electron team.
+
+**[electron-quick-start](https://github.com/electron/electron-quick-start)**
+- JS
+- Bare minimum template
+- Source code is public domain (CC0-1.0 license)
+- Requires changes for bundling/distribution
+- Recommend security enhancements
+
+**[electron-boilerplate](https://github.com/szwacz/electron-boilerplate)**
+- JS
+- Can distribute right away
+- Recommend security enhancements (or refactor if moving to a production app)
