@@ -98,6 +98,7 @@ These templates are ready and recommended to use when building an app you may us
 
 **[secure-electron-template](https://github.com/reZach/secure-electron-template)**
 - React
+- Can distribute right away
 - Has additional features you may want
 - Secure by default
 
