@@ -27,9 +27,19 @@ For each boilerplate/template, public metrics such as the number of stars, commi
 
 # Current templates/boilerplates
 Based on our initial review, we can see that only a few templates have current versions of Electron, let's focus on these projects as they are the most up-to-date.
-- secure-electron-template
-- electron-boilerplate
-- electron-react-boilerplate
-- electron-quick-start
-- bozon
-- angular-electron
+- [secure-electron-template](https://github.com/reZach/secure-electron-template)
+- [electron-boilerplate](https://github.com/szwacz/electron-boilerplate) (szwacz)
+- [electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate)
+- [electron-quick-start](https://github.com/electron/electron-quick-start)
+- [bozon](https://github.com/railsware/bozon)
+- [angular-electron](https://github.com/maximegris/angular-electron)
+
+For each of these templates, we will compare _features_ each template provides, as well as what front-end js framework that is used.
+
+> Note - (library) is used if a library is used for this feature. (example) is used if the code is a raw implementation of that feature.
+
+|Name|Hello world|E2E tests|Bundler|Create distributable|JS framework|Page routing|Local data store|Custom context menu|i18n support|License key validation|
+|---|---|---|---|---|---|---|---|---|---|---|
+|[secure-electron-template](https://github.com/reZach/secure-electron-template)|✅|❌|Webpack|✅ (library)|React|Redux|✅ (library)|✅ (library)|✅ (library)|✅ (library)|
+|[electron-boilerplate](https://github.com/szwacz/electron-boilerplate)|✅|✅ (library)|Webpack|✅ (library)|JS|❌|✅ (example)|❌|❌|❌|
+|[electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate)|✅|✅ (library)|Webpack|✅ (library)|React (w/ Typescript)|❌|❌|❌|❌|❌|
