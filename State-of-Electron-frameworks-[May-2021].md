@@ -50,7 +50,7 @@ For each of these templates, we will compare _features_ each template provides, 
 After this review, the up-to-date templates are placed into three camps: kitchen-sinks, hello worlds and bare minimum.
 
 ## Kitchen sinks
-These templates have more features than other templates. These templates may include features you may or may not desire for your application.
+These templates have more features than other templates. These templates may include features you may desire for your application.
 - [secure-electron-template](https://github.com/reZach/secure-electron-template)
 - [angular-electron](https://github.com/maximegris/angular-electron)
 
