@@ -65,7 +65,7 @@ This template is likely best if you want to create your app with the least amoun
 - [electron-quick-start](https://github.com/electron/electron-quick-start)
 
 # Security review
-It has been [the trend](https://www.electronjs.org/docs/tutorial/security#2-do-not-enable-nodejs-integration-for-remote-content) to move towards more secure way of building Electron applications. We will do a security review based on [the checklist](https://www.electronjs.org/docs/tutorial/security#checklist-security-recommendations) from the Electron team on the most up-to-date templates.
+It has been [the trend](https://betterprogramming.pub/2020-005-electron-apps-are-getting-faster-and-safer-3c045c39f61f) to move towards more secure way of building Electron applications. We will do a security review based on [the checklist](https://www.electronjs.org/docs/tutorial/security#checklist-security-recommendations) from the Electron team on the most up-to-date templates.
 
 > Note; out of all of the below security suggestions, disabling `nodeIntegration` and enabling `contextIsolation` are expected to require the most refactoring in a given Electron application if you'd like to secure your Electron application.
 
