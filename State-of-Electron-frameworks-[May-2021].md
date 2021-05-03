@@ -104,7 +104,7 @@ These templates are ready and recommended to use when building an app you may us
 **[vite-electron-builder](https://github.com/cawa-93/vite-electron-builder)**
 - Vue
 - Can distribute right away
-- Secure by default
+- Recommend security enhancements
 
 **[secure-electron-template](https://github.com/reZach/secure-electron-template)**
 - React
