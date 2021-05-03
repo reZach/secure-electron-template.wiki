@@ -24,6 +24,7 @@ For each boilerplate/template, public metrics such as the number of stars, commi
 |electron-gatsby-boilerplate|[zonayedpca](https://github.com/zonayedpca)|❌|9.4.0|[Github](https://github.com/zonayedpca/electron-gatsby-boilerplate)|MIT|28|53|0/1|2020-04-10|Simple Minimal Electron Gatsby Boilerplate. Create new BrowserWindow easily and speed up your development experience. Also included Automatic Linting, Redux, TravisCI Configuration and GitHub Release|
 |electron-react-redux-boilerplate|[jschr](https://github.com/jschr)|❌|8.2.2|[Github](https://github.com/jschr/electron-react-redux-boilerplate)|MIT|511|114|2/50|2020-04-10|A minimal boilerplate to get started with Electron, React and Redux|
 |electron-react-redux-advanced-boilerplate|[ganeshrvel](https://github.com/ganeshrvel)|❌|4.0.1|[Github](https://github.com/ganeshrvel/electron-react-redux-advanced-boilerplate)|MIT|10|67|0/0|2018-09-20|Advanced and highly scalable boilerplate built using Electron v4, React v16, Redux v4, Webpack v4, Babel v7 {HMR, Loadables, Dynamic Reducer Injection, Selectors, Code splitting}|
+|vite-electron-builder|[cawa-93](https://github.com/cawa-93)|✅|12.0.6|[Github](https://github.com/cawa-93/vite-electron-builder)|MIT|167|532|4/20|2020-11-20|Secure boilerplate for Electron app based on Vite. TypeScript + Vue/React/Angular/Svelte/Vanilla|
 
 # Current templates/boilerplates
 Based on our initial review, we can see that only a few templates have current versions of Electron, let's focus on these projects as they are the most up-to-date.
@@ -33,6 +34,7 @@ Based on our initial review, we can see that only a few templates have current v
 - [electron-quick-start](https://github.com/electron/electron-quick-start)
 - [bozon](https://github.com/railsware/bozon)
 - [angular-electron](https://github.com/maximegris/angular-electron)
+- [vite-electron-builder](https://github.com/cawa-93/vite-electron-builder)
 
 For each of these templates, we will compare _features_ each template provides, as well as what front-end js framework that is used.
 
@@ -46,6 +48,7 @@ For each of these templates, we will compare _features_ each template provides, 
 |[electron-quick-start](https://github.com/electron/electron-quick-start)|✅|❌|❌|❌|JS|❌|❌|❌|❌|❌|
 |[bozon](https://github.com/railsware/bozon)|✅|✅ (library)|Webpack|✅ (library)|JS|❌|❌|❌|❌|❌|❌|
 |[angular-electron](https://github.com/maximegris/angular-electron)|✅|✅ (library)|Webpack|✅ (library)|Angular|✅ (library)|❌|❌|✅ (library)|❌|
+|[vite-electron-builder](https://github.com/cawa-93/vite-electron-builder)|✅|✅ (library)|Vite|✅ (library)|Vue|✅ (library)|❌|❌|❌|❌|
 
 After this review, the up-to-date templates are placed into three camps: kitchen-sinks, hello worlds and bare minimum.
 
@@ -59,6 +62,7 @@ These templates have just enough to get you started, but may not have all the co
 - [electron-boilerplate](https://github.com/szwacz/electron-boilerplate) (szwacz)
 - [electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate)
 - [bozon](https://github.com/railsware/bozon)
+- [vite-electron-builder](https://github.com/cawa-93/vite-electron-builder)
 
 ## Bare minimum
 This template is likely best if you want to create your app with the least amount of pre-written code.
@@ -77,6 +81,7 @@ It has been [the trend](https://betterprogramming.pub/2020-005-electron-apps-are
 |[electron-quick-start](https://github.com/electron/electron-quick-start)|✅|✅|✅|❌|✅|❌|✅|✅|✅|✅|❌|❌|❌|✅|✅|
 |[bozon](https://github.com/railsware/bozon)|✅|✅|✅|❌|✅|❌|✅|✅|✅|✅|❌|❌|❌|❌|✅|
 |[angular-electron](https://github.com/maximegris/angular-electron)|✅|❌|❌|❌|✅|❌|✅|✅|✅|✅|❌|❌|❌|✅|✅|
+|[vite-electron-builder](https://github.com/cawa-93/vite-electron-builder)|✅|✅|✅|❌|✅|✅|✅|✅|✅|✅|❌|❌|❌|✅|✅|
 
 # Final verdict
 Due to the fact that a number of repositories do not disable `nodeIntegration` or enable `contextIsolation`, which leave large gaps in security when loading or using _remote_ content, I cannot recommend they be used for production-ready templates without updating these settings. Updating these settings _may_ require substantial work if these features are heavily used within an Electron application.
@@ -95,6 +100,11 @@ These templates are ready and recommended to use when building an app you may us
 - JS
 - Can distribute right away
 - Recommend security enhancements
+
+**[vite-electron-builder](https://github.com/cawa-93/vite-electron-builder)**
+- Vue
+- Can distribute right away
+- Secure by default
 
 **[secure-electron-template](https://github.com/reZach/secure-electron-template)**
 - React
