@@ -42,7 +42,7 @@ For each of these templates, we will compare _features_ each template provides, 
 
 |Name|Hello world|E2E tests|Bundler|Create distributable|JS framework|Page routing|Local data store|Custom context menu|i18n support|License key validation|
 |---|---|---|---|---|---|---|---|---|---|---|
-|[secure-electron-template](https://github.com/reZach/secure-electron-template)|✅|❌|Webpack|✅ (library)|React|✅ (library)|✅ (library)|✅ (library)|✅ (library)|✅ (library)|
+|[secure-electron-template](https://github.com/reZach/secure-electron-template)|✅|✅ (library)|Webpack|✅ (library)|React|✅ (library)|✅ (library)|✅ (library)|✅ (library)|✅ (library)|
 |[electron-boilerplate](https://github.com/szwacz/electron-boilerplate) (szwacz)|✅|✅ (library)|Webpack|✅ (library)|JS|❌|✅ (example)|❌|❌|❌|
 |[electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate)|✅|✅ (library)|Webpack|✅ (library)|React (w/ Typescript)|❌|❌|❌|❌|❌|
 |[electron-quick-start](https://github.com/electron/electron-quick-start)|✅|❌|❌|❌|JS|❌|❌|❌|❌|❌|
