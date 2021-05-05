@@ -6,8 +6,8 @@ For each boilerplate/template, public metrics such as the number of stars, commi
 |Name|Author|Supported|Electron version|URL|License|Stars|Commits|Issues (open/closed)|Create date|About|
 |---|---|---|---|---|---|---|---|---|---|---|
 |secure-electron-template|[reZach](https://github.com/reZach)|✅|12.0.5|[Github](https://github.com/reZach/secure-electron-template)|MIT|687|184|7/49|2020-01-02|The best way to build Electron apps with security in mind|
-|electron-boilerplate|[sindresorhus](https://github.com/sindresorhus)|❌|7.1.1|[Github](https://github.com/sindresorhus/electron-boilerplate)|MIT|655|94|2/13|2015-04-23|Boilerplate to kickstart creating an app with Electron|
-|generator-electron|[sindresorhus](https://github.com/sindresorhus)|❌|7.1.1|[Github](https://github.com/sindresorhus/generator-electron)|MIT|1.5k|58|5/12|2015-04-23|Scaffold out an Electron app boilerplate|
+|electron-boilerplate|[sindresorhus](https://github.com/sindresorhus)|✅|12.0.6|[Github](https://github.com/sindresorhus/electron-boilerplate)|MIT|655|94|2/13|2015-04-23|Boilerplate to kickstart creating an app with Electron|
+|generator-electron|[sindresorhus](https://github.com/sindresorhus)|✅|12.0.6|[Github](https://github.com/sindresorhus/generator-electron)|MIT|1.5k|58|5/12|2015-04-23|Scaffold out an Electron app boilerplate|
 |electron-boilerplate|[szwacz](https://github.com/szwacz)|✅|12.0.2|[Github](https://github.com/szwacz/electron-boilerplate)|MIT|3k|441|0/210|2015-04-25|Boilerplate application for Electron runtime|
 |electron-react-boilerplate|[electron-react-boilerplate](https://github.com/electron-react-boilerplate)|✅|11.0.1|[Github](https://github.com/electron-react-boilerplate/electron-react-boilerplate)|MIT|17.5k|986|104/1300|2015-05-18|A Foundation for Scalable Cross-Platform Apps|
 |lein_template_descjop|[karad](https://github.com/karad)|❌|1.6.6|[Github](https://github.com/karad/lein_template_descjop)|MIT|393|98|6/7|2015-04-17|A Leiningen template(Clojure/ClojureScript Project) for Web based desktop application with Electron (atom-shell)|
@@ -27,8 +27,10 @@ For each boilerplate/template, public metrics such as the number of stars, commi
 |vite-electron-builder|[cawa-93](https://github.com/cawa-93)|✅|12.0.6|[Github](https://github.com/cawa-93/vite-electron-builder)|MIT|167|532|4/20|2020-11-20|Secure boilerplate for Electron app based on Vite. TypeScript + Vue/React/Angular/Svelte/Vanilla|
 
 # Current templates/boilerplates
-Based on our initial review, we can see that only a few templates have current versions of Electron, let's focus on these projects as they are the most up-to-date.
+Based on our initial review, let's focus on these projects as they are the most up-to-date.
 - [secure-electron-template](https://github.com/reZach/secure-electron-template)
+- [electron-boilerplate](https://github.com/sindresorhus/electron-boilerplate) (sindresorhus)
+- [generator-electron](https://github.com/sindresorhus/generator-electron)
 - [electron-boilerplate](https://github.com/szwacz/electron-boilerplate) (szwacz)
 - [electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate)
 - [electron-quick-start](https://github.com/electron/electron-quick-start)
@@ -43,6 +45,8 @@ For each of these templates, we will compare _features_ each template provides, 
 |Name|Hello world|E2E tests|Bundler|Create distributable|JS framework|Page routing|Local data store|Custom context menu|i18n support|License key validation|
 |---|---|---|---|---|---|---|---|---|---|---|
 |[secure-electron-template](https://github.com/reZach/secure-electron-template)|✅|✅ (library)|Webpack|✅ (library)|React|✅ (library)|✅ (library)|✅ (library)|✅ (library)|✅ (library)|
+|[electron-boilerplate](https://github.com/sindresorhus/electron-boilerplate) (sindresorhus)|✅|❌|❌|❌|JS|❌|❌|❌|❌|❌|
+|[generator-electron](https://github.com/sindresorhus/generator-electron)|✅|❌|❌|❌|JS|❌|❌|❌|❌|❌|
 |[electron-boilerplate](https://github.com/szwacz/electron-boilerplate) (szwacz)|✅|✅ (library)|Webpack|✅ (library)|JS|❌|✅ (example)|❌|❌|❌|
 |[electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate)|✅|✅ (library)|Webpack|✅ (library)|React (w/ Typescript)|❌|❌|❌|❌|❌|
 |[electron-quick-start](https://github.com/electron/electron-quick-start)|✅|❌|❌|❌|JS|❌|❌|❌|❌|❌|
@@ -66,6 +70,8 @@ These templates have just enough to get you started, but may not have all the co
 
 ## Bare minimum
 This template is likely best if you want to create your app with the least amount of pre-written code.
+- [electron-boilerplate](https://github.com/sindresorhus/electron-boilerplate) (sindresorhus)
+- [generator-electron](https://github.com/sindresorhus/generator-electron)
 - [electron-quick-start](https://github.com/electron/electron-quick-start)
 
 # Security review
@@ -76,7 +82,9 @@ It has been [the trend](https://betterprogramming.pub/2020-005-electron-apps-are
 |Name|Load secure content|Disable `nodeIntegration`|Enable `contextIsolation`|Use `setPermissionRequestHandler`|`webSecurity` enabled|CSP defined|`allowRunningInsecureContent` is false|Experimental features disabled|`enableBlinkFeatures` disabled|Do not use `allowpopups`|Verify `<webview>` options|Disable navigation|Disable creation of new windows|Do not use `openExternal`|Current version of Electron|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |[secure-electron-template](https://github.com/reZach/secure-electron-template)|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|
-|[electron-boilerplate](https://github.com/szwacz/electron-boilerplate)|✅|❌|❌|❌|✅|❌|✅|✅|✅|✅|❌|❌|❌|❌|✅|
+|[electron-boilerplate](https://github.com/sindresorhus/electron-boilerplate) (sindresorhus)|✅|✅|✅|❌|✅|❌|✅|✅|✅|✅|❌|❌|❌|❌|✅|
+|[generator-electron](https://github.com/sindresorhus/generator-electron)|✅|✅|✅|❌|✅|❌|✅|✅|✅|✅|❌|❌|❌|❌|✅|
+|[electron-boilerplate](https://github.com/szwacz/electron-boilerplate) (szwacz)|✅|❌|❌|❌|✅|❌|✅|✅|✅|✅|❌|❌|❌|❌|✅|
 |[electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate)|✅|❌|❌|❌|✅|❌|✅|✅|✅|✅|❌|❌|❌|❌|✅|
 |[electron-quick-start](https://github.com/electron/electron-quick-start)|✅|✅|✅|❌|✅|❌|✅|✅|✅|✅|❌|❌|❌|✅|✅|
 |[bozon](https://github.com/railsware/bozon)|✅|✅|✅|❌|✅|❌|✅|✅|✅|✅|❌|❌|❌|❌|✅|
@@ -88,6 +96,18 @@ Due to the fact that a number of repositories do not disable `nodeIntegration` o
 
 ## Production-ready templates
 These templates are ready and recommended to use when building an app you may use on your local machine or distribute/sell to others.
+
+**[electron-boilerplate](https://github.com/sindresorhus/electron-boilerplate) (sindresorhus)**
+- JS
+- Bare minimum template
+- Requires changes for bundling/distribution
+- Recommend security enhancements
+
+**[generator-electron](https://github.com/sindresorhus/generator-electron)**
+- JS
+- Bare minimum template
+- Requires changes for bundling/distribution
+- Recommend security enhancements
 
 **[electron-quick-start](https://github.com/electron/electron-quick-start)**
 - JS
@@ -115,7 +135,7 @@ These templates are ready and recommended to use when building an app you may us
 ## Local-resource only templates
 These templates should only be used on your local machine and should _not_ render or use remote resources due to security settings that are not set to the recommended secure practices set out by the Electron team. **If security settings are updated, these templates can be valid to use for production apps**.
 
-**[electron-boilerplate](https://github.com/szwacz/electron-boilerplate)**
+**[electron-boilerplate](https://github.com/szwacz/electron-boilerplate) (szwacz)**
 - JS
 - Can distribute right away
 - Recommend security enhancements
