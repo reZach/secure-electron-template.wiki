@@ -97,6 +97,31 @@ Due to the fact that a number of repositories do not disable `nodeIntegration` o
 ## Production-ready templates
 These templates are ready and recommended to use when building an app you may use on your local machine or distribute/sell to others.
 
+### Kitchen sinks
+These templates have more features than other templates. These templates may include features you may desire for your application.
+
+**[secure-electron-template](https://github.com/reZach/secure-electron-template)**
+- React
+- Can distribute right away
+- Has additional features you may want
+- Secure by default
+
+### Hello worlds
+These templates have just enough to get you started, but may not have all the components set up for a production-ready app.
+
+**[bozon](https://github.com/railsware/bozon)**
+- JS
+- Can distribute right away
+- Recommend security enhancements
+
+**[vite-electron-builder](https://github.com/cawa-93/vite-electron-builder)**
+- Vue
+- Can distribute right away
+- Recommend security enhancements
+
+### Bare minimum
+This template is likely best if you want to create your app with the least amount of pre-written code.
+
 **[electron-boilerplate](https://github.com/sindresorhus/electron-boilerplate) (sindresorhus)**
 - JS
 - Bare minimum template
@@ -116,24 +141,21 @@ These templates are ready and recommended to use when building an app you may us
 - Requires changes for bundling/distribution
 - Recommend security enhancements
 
-**[bozon](https://github.com/railsware/bozon)**
-- JS
-- Can distribute right away
-- Recommend security enhancements
-
-**[vite-electron-builder](https://github.com/cawa-93/vite-electron-builder)**
-- Vue
-- Can distribute right away
-- Recommend security enhancements
-
-**[secure-electron-template](https://github.com/reZach/secure-electron-template)**
-- React
-- Can distribute right away
-- Has additional features you may want
-- Secure by default
 
 ## Local-resource only templates
 These templates should only be used on your local machine and should _not_ render or use remote resources due to security settings that are not set to the recommended secure practices set out by the Electron team. **If security settings are updated, these templates can be valid to use for production apps**.
+
+### Kitchen sinks
+These templates have more features than other templates. These templates may include features you may desire for your application.
+
+**[angular-electron](https://github.com/maximegris/angular-electron)**
+- Angular
+- Can distribute right away
+- Has additional features you may want
+- Recommend security enhancements
+
+### Hello worlds
+These templates have just enough to get you started, but may not have all the components set up for a production-ready app.
 
 **[electron-boilerplate](https://github.com/szwacz/electron-boilerplate) (szwacz)**
 - JS
@@ -145,8 +167,3 @@ These templates should only be used on your local machine and should _not_ rende
 - Can distribute right away
 - Recommend security enhancements
 
-**[angular-electron](https://github.com/maximegris/angular-electron)**
-- Angular
-- Can distribute right away
-- Has additional features you may want
-- Recommend security enhancements
